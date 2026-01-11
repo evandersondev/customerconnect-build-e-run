@@ -63,7 +63,7 @@ Content-Type: application/json
   > Paramentros: [int page, int pageSize, String orderBy, String cpf, String email]
 
 ```http
-http://localhost:8080/customers
+GET http://localhost:8080/customers
 ```
 
 <br>
